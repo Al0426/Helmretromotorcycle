@@ -1,0 +1,873 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Retro Motorcycle Helmet Premium – Rp199.000</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+    :root {
+      --gold: #D4AF37;
+      --gold-light: #F5E9C9;
+      --gold-dark: #B8860B;
+      --charcoal: #121212;
+      --dark-gray: #2A2A2A;
+      --light: #FAFAFA;
+      --gray: #888;
+      --border: #EAEAEA;
+      --red: #C62828;
+      --shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+      --shadow-hover: 0 20px 50px rgba(0, 0, 0, 0.15);
+      --radius: 20px;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: #fff;
+      color: var(--charcoal);
+      line-height: 1.6;
+      padding: 20px 16px;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    /* Brand Logo */
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 20px;
+      font-weight: 700;
+      font-size: 1.3rem;
+      color: var(--charcoal);
+    }
+    
+    .brand-icon {
+      width: 32px;
+      height: 32px;
+      background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-weight: 800;
+      font-size: 1.1rem;
+    }
+
+    /* Title Section */
+    h1 {
+      font-weight: 800;
+      font-size: 2.2rem;
+      margin: 8px 0 6px;
+      letter-spacing: -0.5px;
+      color: var(--charcoal);
+      line-height: 1.3;
+      text-align: center;
+    }
+    
+    @media (max-width: 600px) {
+      h1 { font-size: 1.8rem; }
+    }
+
+    .subtitle {
+      font-weight: 400;
+      font-size: 1.05rem;
+      color: var(--gray);
+      margin-bottom: 16px;
+      text-align: center;
+    }
+
+    /* Promo Badge */
+    .promo-badge {
+      background: linear-gradient(135deg, #ff6b35, #ff8e53);
+      color: white;
+      padding: 8px 20px;
+      border-radius: 100px;
+      font-size: 0.95rem;
+      font-weight: 700;
+      display: inline-block;
+      margin-bottom: 16px;
+      box-shadow: 0 5px 15px rgba(255, 107, 53, 0.3);
+      text-align: center;
+      width: 100%;
+    }
+
+    /* Countdown Timer */
+    .countdown {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      margin: 20px 0 24px;
+    }
+    
+    .countdown-item {
+      background: var(--charcoal);
+      color: white;
+      width: 70px;
+      height: 70px;
+      border-radius: 14px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      font-size: 1.5rem;
+      font-weight: 700;
+      box-shadow: var(--shadow);
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .countdown-item::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 4px;
+      background: var(--gold);
+    }
+    
+    .countdown-label {
+      font-size: 0.8rem;
+      margin-top: 4px;
+      opacity: 0.9;
+      font-weight: 500;
+    }
+    
+    @media (max-width: 600px) {
+      .countdown-item {
+        width: 60px;
+        height: 60px;
+        font-size: 1.3rem;
+      }
+    }
+
+    /* Price Box */
+    .price-box {
+      background: linear-gradient(135deg, #fff9f0, #fff3e0);
+      border: 1px solid #ffe0b2;
+      border-radius: 18px;
+      padding: 20px;
+      margin: 16px auto 28px;
+      max-width: 500px;
+      text-align: center;
+      box-shadow: var(--shadow);
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .price-box::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 4px;
+      background: linear-gradient(to right, var(--gold), var(--gold-dark));
+    }
+    
+    .price {
+      font-size: 2.2rem;
+      color: var(--charcoal);
+      font-weight: 800;
+    }
+    
+    .original {
+      text-decoration: line-through;
+      font-size: 1.2rem;
+      color: #999;
+      margin-left: 10px;
+    }
+
+    /* Hero Image */
+    .hero {
+      position: relative;
+      margin: 20px auto 30px;
+      max-width: 100%;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+      border: 1px solid var(--border);
+      transition: all 0.4s ease;
+    }
+    
+    .hero:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 25px 50px rgba(0,0,0,0.2);
+    }
+    
+    .hero img {
+      width: 100%;
+      display: block;
+      transition: transform 0.5s ease;
+    }
+    
+    .hero:hover img {
+      transform: scale(1.03);
+    }
+
+    /* Gallery Thumbnails */
+    .gallery {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin: 24px 0 32px;
+    }
+    
+    .thumb {
+      width: 70px;
+      height: 70px;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 2px solid transparent;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    
+    .thumb:hover,
+    .thumb.active {
+      border-color: var(--gold);
+      transform: scale(1.08);
+      box-shadow: 0 8px 20px rgba(212, 175, 55, 0.3);
+    }
+    
+    .thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* Cards */
+    .specs-card, .color-tips, .features-card {
+      background: white;
+      border-radius: 20px;
+      padding: 30px;
+      margin: 30px auto;
+      box-shadow: var(--shadow);
+      border: 1px solid var(--border);
+      max-width: 700px;
+      transition: all 0.3s ease;
+    }
+    
+    .specs-card:hover, .color-tips:hover, .features-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-hover);
+    }
+
+    .section-title {
+      font-weight: 700;
+      font-size: 1.5rem;
+      color: var(--charcoal);
+      margin-bottom: 22px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      justify-content: center;
+    }
+    
+    .section-title i {
+      color: var(--gold);
+    }
+
+    /* Fitur */
+    .features-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      text-align: left;
+    }
+    
+    .feature-item {
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+      padding: 16px;
+      border-radius: 14px;
+      transition: all 0.3s ease;
+      background: linear-gradient(to right, rgba(212, 175, 55, 0.05), transparent);
+    }
+    
+    .feature-item:hover {
+      background: linear-gradient(to right, rgba(212, 175, 55, 0.1), transparent);
+    }
+    
+    .icon {
+      display: inline-block;
+      width: 24px;
+      height: 24px;
+      background: var(--gold);
+      mask-size: cover;
+      -webkit-mask-size: cover;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+    
+    .icon-lightning {
+      -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23000' d='M13 3v10h8l-8 10v-10H5l8-10z'/%3E%3C/svg%3E");
+      mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23000' d='M13 3v10h8l-8 10v-10H5l8-10z'/%3E%3C/svg%3E");
+    }
+    
+    .icon-shield {
+      -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23000' d='M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z'/%3E%3C/svg%3E");
+      mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23000' d='M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z'/%3E%3C/svg%3E");
+    }
+    
+    .icon-leaf {
+      -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23000' d='M12 2C8.43 2 5.23 3.54 3.06 6.17c-1.15 1.4-1.84 3.28-1.84 5.32 0 2.05.69 3.93 1.84 5.32 2.17 2.64 5.37 4.18 8.94 4.18s6.77-1.54 8.94-4.18c1.15-1.4 1.84-3.28 1.84-5.32 0-2.05-.69-3.93-1.84-5.32C18.77 3.54 15.57 2 12 2zm0 17c-2.86 0-5.33-1.5-6.6-3.76.68-1.3 1.8-2.32 3.18-2.86C9.42 13.7 10.66 14.5 12 14.5s2.58-.8 3.42-2.12c1.38.54 2.5 1.56 3.18 2.86C17.33 17.5 14.86 19 12 19z'/%3E%3C/svg%3E");
+      mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23000' d='M12 2C8.43 2 5.23 3.54 3.06 6.17c-1.15 1.4-1.84 3.28-1.84 5.32 0 2.05.69 3.93 1.84 5.32 2.17 2.64 5.37 4.18 8.94 4.18s6.77-1.54 8.94-4.18c1.15-1.4 1.84-3.28 1.84-5.32 0-2.05-.69-3.93-1.84-5.32C18.77 3.54 15.57 2 12 2zm0 17c-2.86 0-5.33-1.5-6.6-3.76.68-1.3 1.8-2.32 3.18-2.86C9.42 13.7 10.66 14.5 12 14.5s2.58-.8 3.42-2.12c1.38.54 2.5 1.56 3.18 2.86C17.33 17.5 14.86 19 12 19z'/%3E%3C/svg%3E");
+    }
+    
+    .icon-fan {
+      -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23000' d='M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm-1-13h2v6h-2zm0 8h2v2h-2z'/%3E%3C/svg%3E");
+      mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23000' d='M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm-1-13h2v6h-2zm0 8h2v2h-2z'/%3E%3C/svg%3E");
+    }
+    
+    .feature-label {
+      font-weight: 700;
+      color: var(--charcoal);
+      font-size: 1.1rem;
+      margin-bottom: 4px;
+    }
+    
+    .feature-desc {
+      font-size: 0.95rem;
+      color: #666;
+      line-height: 1.6;
+    }
+
+    /* Warna */
+    .color-tips {
+      background: #f8fafc;
+    }
+    
+    .color-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      justify-content: center;
+      margin-top: 20px;
+      margin-bottom: 20px;
+    }
+    
+    .color-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.95rem;
+      padding: 10px 16px;
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    }
+    
+    .color-dot {
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+    }
+    
+    .black { background: #222; border: 1px solid #555; }
+    .white { background: #fff; border: 1px solid #ccc; }
+    .red { background: var(--red); }
+
+    /* Reviews */
+    .reviews-title {
+      font-weight: 700;
+      font-size: 1.6rem;
+      margin: 36px 0 24px;
+      color: var(--charcoal);
+      text-align: center;
+    }
+    
+    .review {
+      background: white;
+      border-radius: 18px;
+      padding: 26px;
+      margin: 20px auto;
+      max-width: 700px;
+      text-align: left;
+      box-shadow: var(--shadow);
+      border: 1px solid var(--border);
+      transition: transform 0.3s ease;
+    }
+    
+    .review:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-hover);
+    }
+
+    .review-header {
+      display: flex;
+      align-items: center;
+      margin-bottom: 16px;
+    }
+    
+    .review-avatar {
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-right: 16px;
+      border: 2px solid var(--gold-light);
+    }
+    
+    .review-meta {
+      flex: 1;
+    }
+    
+    .review-name {
+      font-weight: 700;
+      font-size: 1.1rem;
+      color: var(--charcoal);
+    }
+    
+    .review-location {
+      font-size: 0.9rem;
+      color: var(--gray);
+    }
+    
+    .review-text {
+      line-height: 1.6;
+      color: #555;
+      font-weight: 400;
+    }
+
+    /* Gallery Section - VERTICAL LAYOUT */
+    .gallery-vertical {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      margin-top: 20px;
+    }
+    
+    .gallery-item-vertical {
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      transition: all 0.4s ease;
+      background: white;
+    }
+    
+    .gallery-item-vertical:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-hover);
+    }
+    
+    .gallery-item-vertical img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* Order Section */
+    .order-section {
+      background: linear-gradient(135deg, #f8fafc, #ffffff);
+      border-radius: 20px;
+      padding: 30px;
+      margin: 40px auto;
+      text-align: center;
+      border: 1px solid rgba(212, 175, 55, 0.2);
+      max-width: 700px;
+      box-shadow: var(--shadow);
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .order-section::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 4px;
+      background: linear-gradient(to right, var(--gold), var(--gold-dark));
+    }
+
+    /* Animasi */
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    
+    .fade-in {
+      animation: fadeIn 0.6s ease-out forwards;
+    }
+    
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.05); }
+      100% { transform: scale(1); }
+    }
+    
+    .pulse {
+      animation: pulse 2s infinite;
+    }
+    
+    .delay-1 { animation-delay: 0.1s; }
+    .delay-2 { animation-delay: 0.2s; }
+    .delay-3 { animation-delay: 0.3s; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Brand -->
+    <div class="brand fade-in">
+      <div class="brand-icon">H</div>
+      <span>Helm Premium</span>
+    </div>
+
+    <!-- Title -->
+    <h1 class="fade-in">Retro Motorcycle Helmet<br>Summer Breathable Electric</h1>
+    <p class="subtitle fade-in delay-1">Half-face • Open Face • Universal • Ringan & Nyaman</p>
+
+    <!-- Promo Badge -->
+    <div class="promo-badge fade-in delay-1">🔥 Promo Berakhir dalam:</div>
+
+    <!-- Countdown Timer -->
+    <div class="countdown fade-in delay-2" id="countdown">
+      <div class="countdown-item">
+        <span id="days">7</span>
+        <span class="countdown-label">Hari</span>
+      </div>
+      <div class="countdown-item">
+        <span id="hours">23</span>
+        <span class="countdown-label">Jam</span>
+      </div>
+      <div class="countdown-item">
+        <span id="minutes">59</span>
+        <span class="countdown-label">Menit</span>
+      </div>
+      <div class="countdown-item">
+        <span id="seconds">59</span>
+        <span class="countdown-label">Detik</span>
+      </div>
+    </div>
+
+    <!-- Price Box -->
+    <div class="price-box fade-in delay-2">
+      <span class="price">Rp199.000</span>
+      <span class="original">Rp350.000</span>
+    </div>
+
+    <!-- Hero Image -->
+    <div class="hero fade-in">
+      <img id="mainImage" src="https://s.alicdn.com/@sc04/kf/H2bdc97746afb4ae783a2f0d6a27fa280V.jpg_960x960q80.jpg" alt="Retro Helmet">
+    </div>
+
+    <!-- Thumbnail Gallery -->
+    <div class="gallery fade-in delay-1">
+      <div class="thumb active" data-image="https://s.alicdn.com/@sc04/kf/H2bdc97746afb4ae783a2f0d6a27fa280V.jpg_960x960q80.jpg">
+        <img src="https://s.alicdn.com/@sc04/kf/H2bdc97746afb4ae783a2f0d6a27fa280V.jpg_720x720q50.jpg" alt="Depan">
+      </div>
+      <div class="thumb" data-image="https://s.alicdn.com/@sc04/kf/H56362913febf4bac88f06c8d89c8004al.jpg_960x960q80.jpg">
+        <img src="https://s.alicdn.com/@sc04/kf/H56362913febf4bac88f06c8d89c8004al.jpg_720x720q50.jpg" alt="Samping">
+      </div>
+      <div class="thumb" data-image="https://s.alicdn.com/@sc04/kf/H0207f2100c5b4f3dad6926b839f8daaaK.jpg_960x960q80.jpg">
+        <img src="https://s.alicdn.com/@sc04/kf/H0207f2100c5b4f3dad6926b839f8daaaK.jpg_720x720q50.jpg" alt="Belakang">
+      </div>
+      <div class="thumb" data-image="https://s.alicdn.com/@sc04/kf/Heb9f6c77bb964ea3b246b23cfac32dc4k.jpg_960x960q80.jpg">
+        <img src="https://s.alicdn.com/@sc04/kf/Heb9f6c77bb964ea3b246b23cfac32dc4k.jpg_720x720q50.jpg" alt="Atas">
+      </div>
+      <div class="thumb" data-image="https://s.alicdn.com/@sc04/kf/H55c53a62ca9f48daadd4f31a948eeec9u.jpg_960x960q80.jpg">
+        <img src="https://s.alicdn.com/@sc04/kf/H55c53a62ca9f48daadd4f31a948eeec9u.jpg_720x720q50.jpg" alt="Detail ventilasi">
+      </div>
+      <div class="thumb" data-image="https://s.alicdn.com/@sc04/kf/H7e10aa316ba14966a5b72e840390722fB.jpg_960x960q80.jpg">
+        <img src="https://s.alicdn.com/@sc04/kf/H7e10aa316ba14966a5b72e840390722fB.jpg_720x720q50.jpg" alt="Pemakaian">
+      </div>
+      <div class="thumb" data-image="https://s.alicdn.com/@sc04/kf/H2bdc97746afb4ae783a2f0d6a27fa280V.jpg_720x720q50.jpg">
+        <img src="https://s.alicdn.com/@sc04/kf/H2bdc97746afb4ae783a2f0d6a27fa280V.jpg_720x720q50.jpg" alt="Kemasan">
+      </div>
+    </div>
+
+    <!-- Fitur Unggulan -->
+    <div class="features-card fade-in">
+      <div class="section-title">
+        <i class="fas fa-star"></i>
+        Fitur Unggulan
+      </div>
+      <div class="features-grid">
+        <div class="feature-item">
+          <div class="icon icon-lightning"></div>
+          <div>
+            <div class="feature-label">Ultra Ringan</div>
+            <div class="feature-desc">±280–320 gram — nyaman dipakai berjam-jam tanpa lelah.</div>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="icon icon-shield"></div>
+          <div>
+            <div class="feature-label">Tahan Benturan</div>
+            <div class="feature-desc">Shell ABS + busa EPS berkualitas — menyerap energi benturan optimal.</div>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="icon icon-leaf"></div>
+          <div>
+            <div class="feature-label">Jaring Anti-Serangga</div>
+            <div class="feature-desc">Ventilasi strategis dengan jaring halus — udara masuk, serangga tertahan.</div>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="icon icon-fan"></div>
+          <div>
+            <div class="feature-label">Sirkulasi Udara Optimal</div>
+            <div class="feature-desc">12+ ventilasi aliran udara — kepala tetap sejuk di cuaca panas.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Gallery Section - VERTICAL LAYOUT -->
+    <div class="specs-card fade-in">
+      <div class="section-title">
+        <i class="fas fa-images"></i>
+        Galeri Produk
+      </div>
+      <div class="gallery-vertical">
+        <div class="gallery-item-vertical">
+          <img src="https://m.media-amazon.com/images/I/61hmn1VNgCL._AC_SL1500_.jpg" alt="Helm Depan">
+        </div>
+        <div class="gallery-item-vertical">
+          <img src="https://m.media-amazon.com/images/I/718GBdrWNIL._AC_SL1500_.jpg" alt="Helm Samping">
+        </div>
+        <div class="gallery-item-vertical">
+          <img src="https://m.media-amazon.com/images/I/61G3jMVHNfL._AC_SL1500_.jpg" alt="Helm Belakang">
+        </div>
+        <div class="gallery-item-vertical">
+          <img src="https://m.media-amazon.com/images/I/61-wK1E3CXL._AC_SL1500_.jpg" alt="Helm Atas">
+        </div>
+        <div class="gallery-item-vertical">
+          <img src="https://m.media-amazon.com/images/I/61wcUkPrgkL._AC_SL1500_.jpg" alt="Detail Ventilasi">
+        </div>
+        <div class="gallery-item-vertical">
+          <img src="https://m.media-amazon.com/images/I/61AECpPJBKL._AC_SL1500_.jpg" alt="Pemakaian">
+        </div>
+        <div class="gallery-item-vertical">
+          <img src="https://m.media-amazon.com/images/I/61ShAKv9jAL._AC_SL1500_.jpg" alt="Kemasan">
+        </div>
+        <div class="gallery-item-vertical">
+          <img src="https://m.media-amazon.com/images/I/81-9OtNQXhL._AC_SL1500_.jpg" alt="Kemasan">
+        </div>
+      </div>
+    </div>
+
+    <!-- Saran Warna -->
+    <div class="color-tips fade-in">
+      <div class="section-title">
+        <i class="fas fa-palette"></i>
+        Rekomendasi Warna Terlaris
+      </div>
+      <p style="font-size:0.95rem; color:#555; line-height:1.6; text-align: center; margin-bottom: 16px;">
+        Berdasarkan data penjualan grosir 2024–2025:
+      </p>
+      <div class="color-list">
+        <div class="color-item"><div class="color-dot black"></div> Hitam Matte (52%)</div>
+        <div class="color-item"><div class="color-dot white"></div> Putih Bersih (30%)</div>
+        <div class="color-item"><div class="color-dot red"></div> Merah Sporty (12%)</div>
+      </div>
+      <p style="font-size:0.9rem; margin-top:16px; color:#666; text-align: center;">
+        <strong>💡 Tips:</strong> Hitam Matte paling diminati — timeless & mudah dijual ulang.
+      </p>
+    </div>
+
+    <!-- Ulasan -->
+    <h2 class="reviews-title fade-in">💬 Ulasan Pengguna</h2>
+
+    <!-- Review 1 -->
+    <div class="review fade-in">
+      <div class="review-header">
+        <img src="https://i.pravatar.cc/150?u=ahmad_jakarta&img=1" class="review-avatar" alt="Ahmad">
+        <div class="review-meta">
+          <div class="review-name">Ahmad R.</div>
+          <div class="review-location">Jakarta</div>
+        </div>
+      </div>
+      <p class="review-text">Desain retro-nya keren banget! Ringan, nggak bikin gerah — cocok buat harian.</p>
+    </div>
+
+    <!-- Review 2 -->
+    <div class="review fade-in">
+      <div class="review-header">
+        <img src="https://i.pravatar.cc/150?u=siti_bandung&img=2" class="review-avatar" alt="Siti">
+        <div class="review-meta">
+          <div class="review-name">Siti L.</div>
+          <div class="review-location">Bandung</div>
+        </div>
+      </div>
+      <p class="review-text">Ukurannya pas di kepala saya (ukuran M). Tali gesper smooth, tidak licin.</p>
+    </div>
+
+    <!-- Review 3 -->
+    <div class="review fade-in">
+      <div class="review-header">
+        <img src="https://i.pravatar.cc/150?u=budi_yogya&img=3" class="review-avatar" alt="Budi">
+        <div class="review-meta">
+          <div class="review-name">Budi H.</div>
+          <div class="review-location">Yogyakarta</div>
+        </div>
+      </div>
+      <p class="review-text">Kemasan rapi, produk premium sejak unboxing. Finishing rapi, tidak ada bau plastik.</p>
+    </div>
+
+    <!-- Order Section -->
+    <div class="order-section fade-in">
+      <div class="section-title" style="margin-bottom:20px;">
+        <i class="fas fa-shopping-cart"></i>
+        PESAN SEKARANG
+      </div>
+      
+      <!-- OrderOnline Embed Code -->
+      <div class="ooef">
+        <form class="orderonline-embed-form" data-username="emma" data-product-slug="rf66yggtydfd46t" data-product-id="6934691496207fb2bc07f84e" id="oo-embed-form-rf66yggtydfd46t-9537" data-origin="orderonline">
+          <div class="ooef-loader">
+            <style>
+              .ooef-loader{visibility:hidden;opacity:0;position:absolute;left:0;right:0;top:0;bottom:0;display:flex;justify-content:center;align-items:center;flex-direction:column;animation:ooLoadingIn 10s ease;-webkit-animation:ooLoadingIn 10s ease;animation-fill-mode:forwards;overflow:hidden}
+              @keyframes ooLoadingIn{0%{visibility:hidden;opacity:0}20%{visibility:visible;opacity:0}100%{visibility:visible;opacity:1}}
+              @-webkit-keyframes ooLoadingIn{0%{visibility:hidden;opacity:0}20%{visibility:visible;opacity:0}100%{visibility:visible;opacity:1}}
+              .ooef-loader>div,.ooef-loader>div:after{border-radius:50%;width:2.5rem;height:2.5rem}
+              .ooef-loader>div{font-size:10px;position:relative;text-indent:-9999em;border:.25rem solid #f5f5f5;border-left:.25rem solid #55c4cf;-webkit-transform:translateZ(0);-ms-transform:translateZ(0);transform:translateZ(0);-webkit-animation:ooLoading 1.1s infinite linear;animation:ooLoading 1.1s infinite linear}
+              .ooef-loader.error>div{border-left:.25rem solid #ff4500;animation-duration:5s}
+              @-webkit-keyframes ooLoading{0%{-webkit-transform:rotate(0);transform:rotate(0)}100%{-webkit-transform:rotate(360deg);transform:rotate(360deg)}}
+              @keyframes ooLoading{0%{-webkit-transform:rotate(0);transform:rotate(0)}100%{-webkit-transform:rotate(360deg);transform:rotate(360deg)}}
+            </style>
+            <div aria-live="polite" role="status"><div>Loading...</div></div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Countdown Timer Script -->
+  <script>
+    // Hitung mundur: 7 hari dari sekarang
+    function updateCountdown() {
+      const now = new Date();
+      const target = new Date();
+      target.setDate(now.getDate() + 7); // 7 hari ke depan
+      target.setHours(23, 59, 59, 999);
+
+      const diff = target - now;
+      if (diff <= 0) {
+        document.getElementById('countdown').innerHTML = '<div style="color:var(--red); font-weight:700; font-size:1.2rem;">Promo telah berakhir</div>';
+        return;
+      }
+
+      const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+      const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+      const seconds = Math.floor((diff % (1000 * 60)) / 1000);
+
+      document.getElementById('days').textContent = String(days).padStart(2, '0');
+      document.getElementById('hours').textContent = String(hours).padStart(2, '0');
+      document.getElementById('minutes').textContent = String(minutes).padStart(2, '0');
+      document.getElementById('seconds').textContent = String(seconds).padStart(2, '0');
+    }
+
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+  </script>
+
+  <!-- OrderOnline Embed Script -->
+  <script>
+    if (typeof xLogError != 'function') {
+      var xLogError = function (error) {
+        var req = new XMLHttpRequest();
+        var payload = JSON.stringify({ url: document.location.href, line: error.line, stack: error.stack });
+        var params = 'message=' + encodeURIComponent(error.name) + '&payload=' + encodeURIComponent(payload) + '&type=embed&level=error';
+        req.open('POST', 'https://api.orderonline.id/log', true);
+        req.setRequestHeader('Content-type', 'application/x-www-form-urlencoded');
+        req.send(params);
+      };
+    }
+    try {
+      if (typeof xEmbedScript != 'function') {
+        var xEmbedScript = function () {
+          !function(w, d, e, v, id, t, s) {
+            if (d.getElementById(id)) return;
+            t = d.createElement(e); t.async = !0; t.src = v; t.id = id;
+            s = d.getElementsByTagName(e)[0]; s.parentNode.insertBefore(t, s);
+          }(window, document, 'script', 'https://cdn.orderonline.id/js/embed-v2-slim.min.js?v=8.0.4', 'oo-embed-js');
+        };
+      }
+      if (typeof xEmbedInit != 'function') {
+        var xEmbedInit = function (w, n) {
+          if (w.ooe) return;
+          n = w.ooe = function() { n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments) };
+          if (!w._ooe) w._ooe = n;
+          n.push = n; n.loaded = !0; n.version = '8.0.4'; n.queue = [];
+        };
+      }
+      xEmbedInit(window);
+      ooe('setup', 'redirect', 'https://emma.orderonline.id');
+      ooe('init', '5f16831a9d8e8e4fb67472e5', '6934691496207fb2bc07f84e', null, 'oo-embed-form-rf66yggtydfd46t-9537', {
+        "mode":"page",
+        "action":"Klik untuk pemesanan",
+        "title":"Form Pemesanan",
+        "triggerPixel":true,
+        "triggerGtm":false
+      });
+      if (!window.jQuery) {
+        !function(w, d, e, v, id, t, s) {
+          if (d.getElementById(id)) return;
+          t = d.createElement(e); t.async = !0; t.src = v; t.id = id;
+          t.addEventListener('load', xEmbedScript);
+          s = d.getElementsByTagName(e)[0]; s.parentNode.insertBefore(t, s);
+        }(window, document, 'script', 'https://cdn.orderonline.id/js/vendor/jquery.min.js', 'oo-embed-jquery');
+      } else {
+        xEmbedScript();
+      }
+    } catch (e) {
+      xLogError(e);
+    }
+  </script>
+
+  <!-- Gallery Interaction -->
+  <script>
+    // Thumbnail click handler
+    document.querySelectorAll('.thumb').forEach(thumb => {
+      thumb.addEventListener('click', () => {
+        // Remove active class from all thumbnails
+        document.querySelectorAll('.thumb').forEach(t => t.classList.remove('active'));
+        // Add active class to clicked thumbnail
+        thumb.classList.add('active');
+        // Update main image
+        const src = thumb.getAttribute('data-image');
+        document.getElementById('mainImage').src = src;
+      });
+    });
+
+    // Add scroll animation
+    const observerOptions = {
+      threshold: 0.1,
+      rootMargin: '0px 0px -50px 0px'
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('fade-in');
+        }
+      });
+    }, observerOptions);
+
+    // Observe elements for animation
+    document.querySelectorAll('.features-card, .specs-card, .color-tips, .review, .order-section').forEach(el => {
+      observer.observe(el);
+    });
+  </script>
+</body>
+</html>
